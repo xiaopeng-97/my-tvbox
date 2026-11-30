@@ -334,3 +334,10 @@
 {"date": "2026-11-29", "ts": 1795921305, "key": "ikunzyapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.38, "l4_ms": 0.3}
 {"date": "2026-11-29", "ts": 1795921305, "key": "rycjapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 1.26, "l4_ms": 0.4}
 {"date": "2026-11-29", "ts": 1795921305, "key": "hongniuzy2", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.1, "l4_ms": 0.27}
+{"date": "2026-11-30", "ts": 1796009149, "key": "jyzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 100.0, "l1_ms": 0.2, "l4_ms": 0.43}
+{"date": "2026-11-30", "ts": 1796009149, "key": "360zy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 100.0, "l1_ms": 1.19, "l4_ms": 0.76}
+{"date": "2026-11-30", "ts": 1796009149, "key": "cxkjg", "ok": false, "verdict": null, "result": "degraded", "score": 20.0, "l1_ms": 0, "l4_ms": null}
+{"date": "2026-11-30", "ts": 1796009149, "key": "apiyhzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 0, "l1_ms": 0.45, "l4_ms": 0.62}
+{"date": "2026-11-30", "ts": 1796009149, "key": "ikunzyapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.27, "l4_ms": 0.29}
+{"date": "2026-11-30", "ts": 1796009149, "key": "rycjapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 1.49, "l4_ms": 0.45}
+{"date": "2026-11-30", "ts": 1796009149, "key": "hongniuzy2", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.21, "l4_ms": 0.33}
