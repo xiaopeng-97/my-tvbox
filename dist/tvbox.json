@@ -3,6 +3,15 @@
  "logo": "",
  "sites": [
   {
+   "key": "lziapi",
+   "name": "★量子资源",
+   "type": 3,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
    "key": "jyzy",
    "name": "金鹰资源",
    "type": 3,
@@ -16,6 +25,24 @@
    "name": "360资源",
    "type": 3,
    "api": "https://360zy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "bfzy",
+   "name": "暴风资源",
+   "type": 3,
+   "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "apibdzy",
+   "name": "百度资源",
+   "type": 3,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -64,13 +91,31 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "bfzyapi",
+   "name": "🌪️暴风影音",
+   "type": 3,
+   "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "lzizy",
+   "name": "量子备用",
+   "type": 3,
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
   }
  ],
  "lives": [
   {
    "name": "精选直播·仅真活",
    "type": 0,
-   "url": "http://127.0.0.1:8899/dist/live.txt"
+   "url": "https://raw.githubusercontent.com/xiaopeng-97/my-tvbox/main/dist/live.txt"
   }
  ],
  "parses": [],
