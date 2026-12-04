@@ -362,3 +362,15 @@
 {"date": "2026-12-03", "ts": 1796333514, "key": "ikunzyapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.18, "l4_ms": 0.21}
 {"date": "2026-12-03", "ts": 1796333514, "key": "rycjapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 1.28, "l4_ms": 0.27}
 {"date": "2026-12-03", "ts": 1796333514, "key": "hongniuzy2", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.22, "l4_ms": 0.19}
+{"date": "2026-12-04", "ts": 1796382134, "key": "lziapi", "ok": false, "verdict": "播放地址不可达", "result": "degraded", "score": 0, "l1_ms": 0.95, "l4_ms": 0}
+{"date": "2026-12-04", "ts": 1796382134, "key": "jyzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 100.0, "l1_ms": 0.12, "l4_ms": 0.27}
+{"date": "2026-12-04", "ts": 1796382134, "key": "360zy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 100.0, "l1_ms": 1.18, "l4_ms": 0.91}
+{"date": "2026-12-04", "ts": 1796382134, "key": "bfzy", "ok": false, "verdict": "播放地址不可达", "result": "degraded", "score": 20.0, "l1_ms": 0.62, "l4_ms": 0}
+{"date": "2026-12-04", "ts": 1796382134, "key": "apibdzy", "ok": false, "verdict": "播放地址不可达", "result": "degraded", "score": 15.0, "l1_ms": 0.22, "l4_ms": 0}
+{"date": "2026-12-04", "ts": 1796382134, "key": "cxkjg", "ok": true, "verdict": "四级通过", "result": "ok", "score": 20.0, "l1_ms": 1.72, "l4_ms": 0.33}
+{"date": "2026-12-04", "ts": 1796382134, "key": "apiyhzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 0, "l1_ms": 0.73, "l4_ms": 0.38}
+{"date": "2026-12-04", "ts": 1796382134, "key": "ikunzyapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.25, "l4_ms": 0.4}
+{"date": "2026-12-04", "ts": 1796382134, "key": "rycjapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 1.3, "l4_ms": 0.35}
+{"date": "2026-12-04", "ts": 1796382134, "key": "hongniuzy2", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.1, "l4_ms": 0.27}
+{"date": "2026-12-04", "ts": 1796382134, "key": "bfzyapi", "ok": false, "verdict": "播放地址不可达", "result": "degraded", "score": 0, "l1_ms": 0.43, "l4_ms": 0}
+{"date": "2026-12-04", "ts": 1796382134, "key": "lzizy", "ok": false, "verdict": "播放地址不可达", "result": "degraded", "score": 10.0, "l1_ms": 0.32, "l4_ms": 0}
