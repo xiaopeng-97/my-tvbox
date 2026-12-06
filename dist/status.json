@@ -1,32 +1,21 @@
 {
- "updated": "2026-12-05T11:31:42Z",
+ "updated": "2026-12-06T03:31:34Z",
  "counts": {
-  "active": 12,
-  "searchable": 11,
-  "sites_standard": 12,
-  "sites_pc": 12,
+  "active": 7,
+  "searchable": 7,
+  "sites_standard": 7,
+  "sites_pc": 7,
   "lives": 1
  },
  "sources": [
-  {
-   "key": "lziapi",
-   "name": "★量子资源",
-   "api": "https://cj.lziapi.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 160561,
-   "last_ok": "2026-12-03",
-   "fail_streak": 2,
-   "uptime_7d": 0.0
-  },
   {
    "key": "jyzy",
    "name": "金鹰资源",
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 120037,
-   "last_ok": "2026-12-05",
+   "total": 120114,
+   "last_ok": "2026-12-06",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -36,21 +25,10 @@
    "api": "https://360zy.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 76425,
-   "last_ok": "2026-12-05",
+   "total": 76498,
+   "last_ok": "2026-12-06",
    "fail_streak": 0,
    "uptime_7d": 100.0
-  },
-  {
-   "key": "bfzy",
-   "name": "暴风资源",
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 166007,
-   "last_ok": "2026-12-03",
-   "fail_streak": 2,
-   "uptime_7d": 0.0
   },
   {
    "key": "cxkjg",
@@ -58,21 +36,10 @@
    "api": "https://ys.cxkjg.cn/api/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 15200,
-   "last_ok": "2026-12-04",
-   "fail_streak": 1,
+   "total": 24574,
+   "last_ok": "2026-12-06",
+   "fail_streak": 0,
    "uptime_7d": 71.4
-  },
-  {
-   "key": "apibdzy",
-   "name": "百度资源",
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 49396,
-   "last_ok": "2026-12-03",
-   "fail_streak": 2,
-   "uptime_7d": 0.0
   },
   {
    "key": "apiyhzy",
@@ -80,8 +47,8 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 106227,
-   "last_ok": "2026-12-05",
+   "total": 106283,
+   "last_ok": "2026-12-06",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -91,8 +58,8 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 67937,
-   "last_ok": "2026-12-05",
+   "total": 67953,
+   "last_ok": "2026-12-06",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -102,8 +69,8 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": null,
    "searchable": 1,
-   "total": 91432,
-   "last_ok": "2026-12-05",
+   "total": 91495,
+   "last_ok": "2026-12-06",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -113,32 +80,10 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 119461,
-   "last_ok": "2026-12-05",
+   "total": 119541,
+   "last_ok": "2026-12-06",
    "fail_streak": 0,
    "uptime_7d": 100.0
-  },
-  {
-   "key": "bfzyapi",
-   "name": "🌪️暴风影音",
-   "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 174170,
-   "last_ok": "2026-12-03",
-   "fail_streak": 2,
-   "uptime_7d": 0.0
-  },
-  {
-   "key": "lzizy",
-   "name": "量子备用",
-   "api": "https://lzizy1.com/api.php/provide/vod/",
-   "score": 0,
-   "searchable": 0,
-   "total": 160401,
-   "last_ok": "2026-12-03",
-   "fail_streak": 2,
-   "uptime_7d": 0.0
   }
  ]
 }
