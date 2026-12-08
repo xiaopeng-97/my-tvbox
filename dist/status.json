@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:57:31Z",
+ "updated": "2026-12-08T13:57:38Z",
  "counts": {
   "active": 7,
   "searchable": 7,
@@ -39,7 +39,7 @@
    "total": 286262,
    "last_ok": "2026-12-07",
    "fail_streak": 1,
-   "uptime_7d": 75.0
+   "uptime_7d": 71.4
   },
   {
    "key": "apiyhzy",
