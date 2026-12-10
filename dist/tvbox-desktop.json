@@ -18,13 +18,6 @@
    "searchable": 1
   },
   {
-   "key": "cxkjg",
-   "name": "创享资源",
-   "type": "cms",
-   "api": "https://ys.cxkjg.cn/api/provide/vod/",
-   "searchable": 1
-  },
-  {
    "key": "apiyhzy",
    "name": "apiyhzy",
    "type": "cms",
@@ -57,7 +50,7 @@
   {
    "name": "精选直播·仅真活",
    "type": 0,
-   "url": "http://127.0.0.1:8899/dist/live.txt"
+   "url": "https://raw.githubusercontent.com/xiaopeng-97/my-tvbox/main/dist/live.txt"
   }
  ],
  "tvboxDesktop": {

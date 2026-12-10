@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T15:58:33Z",
+ "updated": "2026-12-10T10:38:09Z",
  "counts": {
-  "active": 7,
-  "searchable": 7,
-  "sites_standard": 7,
-  "sites_pc": 7,
+  "active": 6,
+  "searchable": 6,
+  "sites_standard": 6,
+  "sites_pc": 6,
   "lives": 1
  },
  "sources": [
@@ -14,8 +14,8 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 120410,
-   "last_ok": "2026-12-09",
+   "total": 120550,
+   "last_ok": "2026-12-10",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -23,23 +23,12 @@
    "key": "360zy",
    "name": "360资源",
    "api": "https://360zy.com/api.php/provide/vod/",
-   "score": 100.0,
+   "score": 75.0,
    "searchable": 1,
    "total": 76759,
    "last_ok": "2026-12-09",
-   "fail_streak": 0,
-   "uptime_7d": 100.0
-  },
-  {
-   "key": "cxkjg",
-   "name": "创享资源",
-   "api": "https://ys.cxkjg.cn/api/provide/vod/",
-   "score": 0,
-   "searchable": 1,
-   "total": 286262,
-   "last_ok": "2026-12-07",
-   "fail_streak": 2,
-   "uptime_7d": 62.5
+   "fail_streak": 1,
+   "uptime_7d": 87.5
   },
   {
    "key": "apiyhzy",
@@ -47,8 +36,8 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 106416,
-   "last_ok": "2026-12-09",
+   "total": 106427,
+   "last_ok": "2026-12-10",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -58,8 +47,8 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 67981,
-   "last_ok": "2026-12-09",
+   "total": 68005,
+   "last_ok": "2026-12-10",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -69,8 +58,8 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": null,
    "searchable": 1,
-   "total": 91775,
-   "last_ok": "2026-12-09",
+   "total": 91848,
+   "last_ok": "2026-12-10",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -80,8 +69,8 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 119851,
-   "last_ok": "2026-12-09",
+   "total": 119971,
+   "last_ok": "2026-12-10",
    "fail_streak": 0,
    "uptime_7d": 100.0
   }
