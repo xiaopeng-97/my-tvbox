@@ -11,13 +11,6 @@
    "searchable": 1
   },
   {
-   "key": "360zy",
-   "name": "360资源",
-   "type": "cms",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "searchable": 1
-  },
-  {
    "key": "apiyhzy",
    "name": "apiyhzy",
    "type": "cms",
@@ -50,7 +43,7 @@
   {
    "name": "精选直播·仅真活",
    "type": 0,
-   "url": "http://127.0.0.1:8899/dist/live.txt"
+   "url": "https://raw.githubusercontent.com/xiaopeng-97/my-tvbox/main/dist/live.txt"
   }
  ],
  "tvboxDesktop": {
