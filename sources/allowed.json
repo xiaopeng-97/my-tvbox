@@ -1,6 +1,6 @@
 {
  "schema": "my-tvbox/sources/1",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "只有通过四级测活（列表/搜索/详情/m3u8首行）的源才会写在这里；由 scripts/discover.py 与 scripts/check_health.py 自动维护",
  "sources": [
   {
@@ -114,16 +114,16 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "type": 3,
    "searchable": 1,
-   "total": 121190,
+   "total": 121276,
    "score": 100.0,
    "status": "active",
    "added": "2026-10-22",
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "fail_streak": 0,
-   "last_update_at": "2026-12-18 01:16:02",
+   "last_update_at": "2026-12-19 05:50:02",
    "categories_removed_reason": "中文分类名会导致客户端分类页返回空；改用接口 class 的 type_id",
    "l4_kind": "HLS-ENC",
-   "l4_kbps": 189.0,
+   "l4_kbps": 254.8,
    "search_n": 8
   },
   {
@@ -133,15 +133,15 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 106716,
+   "total": 106746,
    "score": 0,
    "status": "active",
    "added": "2026-10-25",
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "fail_streak": 0,
-   "last_update_at": "2026-12-17 13:00:13",
+   "last_update_at": "2026-12-18 12:00:51",
    "l4_kind": "TS",
-   "l4_kbps": 106.5,
+   "l4_kbps": 158.4,
    "search_n": 0,
    "last_fail": "2026-11-17"
   },
@@ -153,15 +153,16 @@
    "searchable": 1,
    "categories": [],
    "total": 68081,
-   "score": null,
+   "score": 0,
    "status": "active",
    "added": "2026-10-25",
    "last_ok": "2026-12-18",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_update_at": "2026-12-18 00:39:10",
    "l4_kind": "TS",
    "l4_kbps": 225.4,
-   "search_n": 3
+   "search_n": 3,
+   "last_fail": "2026-12-19"
   },
   {
    "key": "rycjapi",
@@ -170,15 +171,15 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 92438,
+   "total": 92524,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "fail_streak": 0,
-   "last_update_at": "2026-12-18 01:08:39",
+   "last_update_at": "2026-12-19 03:34:54",
    "l4_kind": "TS",
-   "l4_kbps": 117.2,
+   "l4_kbps": 209.3,
    "search_n": 3
   },
   {
@@ -188,15 +189,15 @@
    "type": 3,
    "searchable": 1,
    "categories": [],
-   "total": 120611,
+   "total": 120697,
    "score": null,
    "status": "active",
    "added": "2026-10-25",
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "fail_streak": 0,
-   "last_update_at": "2026-12-18 03:52:03",
+   "last_update_at": "2026-12-19 01:52:03",
    "l4_kind": "HLS-ENC",
-   "l4_kbps": 117.2,
+   "l4_kbps": 325.5,
    "search_n": 8
   },
   {
@@ -523,10 +524,10 @@
  "stats": {
   "active": 5,
   "retired": 22,
-  "last_run": "2026-12-18",
+  "last_run": "2026-12-19",
   "last_changed": {
-   "ok": 5,
-   "degraded": 0,
+   "ok": 4,
+   "degraded": 1,
    "retired": 0,
    "revived": 0
   }
