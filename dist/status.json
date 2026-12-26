@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:55:20Z",
+ "updated": "2026-12-26T02:34:07Z",
  "counts": {
   "active": 8,
   "searchable": 5,
@@ -14,8 +14,8 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 121808,
-   "last_ok": "2026-12-25",
+   "total": 121907,
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -26,7 +26,7 @@
    "score": 0,
    "searchable": 1,
    "total": 106981,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -36,10 +36,10 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 68178,
-   "last_ok": "2026-12-25",
+   "total": 68197,
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
-   "uptime_7d": 71.4
+   "uptime_7d": 85.7
   },
   {
    "key": "rycjapi",
@@ -47,8 +47,8 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": null,
    "searchable": 1,
-   "total": 92918,
-   "last_ok": "2026-12-25",
+   "total": 93009,
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -58,8 +58,8 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 121233,
-   "last_ok": "2026-12-25",
+   "total": 121333,
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -69,10 +69,10 @@
    "api": "https://suoniapi.com/api.php/provide/vod/",
    "score": 35.0,
    "searchable": 0,
-   "total": 147178,
-   "last_ok": "2026-12-25",
+   "total": 151997,
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
-   "uptime_7d": null
+   "uptime_7d": 100.0
   },
   {
    "key": "sdzy",
@@ -80,10 +80,10 @@
    "api": "http://sdzyapi.com/api.php/provide/vod/",
    "score": 35.0,
    "searchable": 0,
-   "total": 124475,
-   "last_ok": "2026-12-25",
+   "total": 127351,
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
-   "uptime_7d": null
+   "uptime_7d": 100.0
   },
   {
    "key": "wujinapi",
@@ -91,10 +91,10 @@
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
    "score": 30.0,
    "searchable": 0,
-   "total": 123130,
-   "last_ok": "2026-12-25",
+   "total": 128257,
+   "last_ok": "2026-12-26",
    "fail_streak": 0,
-   "uptime_7d": null
+   "uptime_7d": 100.0
   }
  ]
 }
