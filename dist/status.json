@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T10:53:50Z",
+ "updated": "2026-12-29T04:29:52Z",
  "counts": {
-  "active": 8,
-  "searchable": 5,
-  "sites_standard": 8,
-  "sites_pc": 8,
+  "active": 9,
+  "searchable": 6,
+  "sites_standard": 9,
+  "sites_pc": 9,
   "lives": 1
  },
  "sources": [
@@ -14,10 +14,21 @@
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "score": 100.0,
    "searchable": 1,
-   "total": 122056,
-   "last_ok": "2026-12-28",
+   "total": 122144,
+   "last_ok": "2026-12-29",
    "fail_streak": 0,
    "uptime_7d": 100.0
+  },
+  {
+   "key": "huyaapi",
+   "name": "虎牙资源",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/",
+   "score": 45.0,
+   "searchable": 1,
+   "total": 117609,
+   "last_ok": "2026-12-29",
+   "fail_streak": 0,
+   "uptime_7d": null
   },
   {
    "key": "apiyhzy",
@@ -25,8 +36,8 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "score": 0,
    "searchable": 1,
-   "total": 107028,
-   "last_ok": "2026-12-28",
+   "total": 107077,
+   "last_ok": "2026-12-29",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -38,8 +49,8 @@
    "searchable": 1,
    "total": 68211,
    "last_ok": "2026-12-27",
-   "fail_streak": 1,
-   "uptime_7d": 85.7
+   "fail_streak": 2,
+   "uptime_7d": 71.4
   },
   {
    "key": "rycjapi",
@@ -47,8 +58,8 @@
    "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "score": null,
    "searchable": 1,
-   "total": 93205,
-   "last_ok": "2026-12-28",
+   "total": 93297,
+   "last_ok": "2026-12-29",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -58,8 +69,8 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "score": null,
    "searchable": 1,
-   "total": 121477,
-   "last_ok": "2026-12-28",
+   "total": 121565,
+   "last_ok": "2026-12-29",
    "fail_streak": 0,
    "uptime_7d": 100.0
   },
@@ -67,34 +78,34 @@
    "key": "suonia",
    "name": "索尼资源",
    "api": "https://suoniapi.com/api.php/provide/vod/",
-   "score": 10.0,
+   "score": 0,
    "searchable": 0,
    "total": 152061,
    "last_ok": "2026-12-27",
-   "fail_streak": 1,
-   "uptime_7d": 66.7
+   "fail_streak": 2,
+   "uptime_7d": 50.0
   },
   {
    "key": "sdzy",
    "name": "闪电资源",
    "api": "http://sdzyapi.com/api.php/provide/vod/",
-   "score": 10.0,
+   "score": 0,
    "searchable": 0,
    "total": 127470,
    "last_ok": "2026-12-27",
-   "fail_streak": 1,
-   "uptime_7d": 66.7
+   "fail_streak": 2,
+   "uptime_7d": 50.0
   },
   {
    "key": "wujinapi",
    "name": "无尽资源",
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
-   "score": 5.0,
+   "score": 0,
    "searchable": 0,
    "total": 128299,
    "last_ok": "2026-12-27",
-   "fail_streak": 1,
-   "uptime_7d": 66.7
+   "fail_streak": 2,
+   "uptime_7d": 50.0
   }
  ]
 }
