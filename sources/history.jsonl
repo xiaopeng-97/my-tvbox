@@ -547,3 +547,9 @@
 {"date": "2026-12-30", "ts": 1798598406, "key": "suonia", "ok": false, "verdict": "播放地址不可达", "result": "retired", "score": 0, "l1_ms": 0.09, "l4_ms": 0}
 {"date": "2026-12-30", "ts": 1798598406, "key": "sdzy", "ok": false, "verdict": "播放地址不可达", "result": "retired", "score": 0, "l1_ms": 0.26, "l4_ms": 0}
 {"date": "2026-12-30", "ts": 1798598406, "key": "wujinapi", "ok": false, "verdict": "播放地址不可达", "result": "retired", "score": 0, "l1_ms": 0.3, "l4_ms": 0}
+{"date": "2026-12-31", "ts": 1798684653, "key": "jyzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 100.0, "l1_ms": 0.1, "l4_ms": 0.28}
+{"date": "2026-12-31", "ts": 1798684653, "key": "huyaapi", "ok": false, "verdict": "播放地址不可达", "result": "degraded", "score": 0, "l1_ms": 0.19, "l4_ms": 0}
+{"date": "2026-12-31", "ts": 1798684653, "key": "apiyhzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 0, "l1_ms": 0.34, "l4_ms": 0.41}
+{"date": "2026-12-31", "ts": 1798684653, "key": "ikunzyapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": 0, "l1_ms": 0.16, "l4_ms": 0.31}
+{"date": "2026-12-31", "ts": 1798684653, "key": "rycjapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 1.31, "l4_ms": 0.42}
+{"date": "2026-12-31", "ts": 1798684653, "key": "hongniuzy2", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.18, "l4_ms": 0.28}
