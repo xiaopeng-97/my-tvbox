@@ -559,3 +559,8 @@
 {"date": "2027-01-01", "ts": 1798771379, "key": "ikunzyapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": 0, "l1_ms": 0.27, "l4_ms": 0.3}
 {"date": "2027-01-01", "ts": 1798771379, "key": "rycjapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 1.6, "l4_ms": 0.38}
 {"date": "2027-01-01", "ts": 1798771379, "key": "hongniuzy2", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.16, "l4_ms": 0.56}
+{"date": "2027-01-02", "ts": 1798857657, "key": "jyzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 100.0, "l1_ms": 0.23, "l4_ms": 0.5}
+{"date": "2027-01-02", "ts": 1798857657, "key": "apiyhzy", "ok": true, "verdict": "四级通过", "result": "ok", "score": 0, "l1_ms": 0.28, "l4_ms": 0.6}
+{"date": "2027-01-02", "ts": 1798857657, "key": "ikunzyapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": 0, "l1_ms": 0.23, "l4_ms": 0.25}
+{"date": "2027-01-02", "ts": 1798857657, "key": "rycjapi", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 1.46, "l4_ms": 0.48}
+{"date": "2027-01-02", "ts": 1798857657, "key": "hongniuzy2", "ok": true, "verdict": "四级通过", "result": "ok", "score": null, "l1_ms": 0.18, "l4_ms": 0.51}
